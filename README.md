@@ -12,6 +12,13 @@ No account · No watermark · No daily limit · Works offline · 12 languages, i
 
 Most online PDF tools upload your documents to their servers. Paperwing doesn't. Every tool runs on your own computer or phone, so contracts, invoices, CVs, ID photos and medical records stay private. Once a tool has been opened, it keeps working without an internet connection.
 
+## New in December 2026
+
+- **Audio to text** – turn WhatsApp voice notes, meetings, interviews and lectures into text in about 100 languages, including Arabic and Urdu, or translate them into English. OpenAI's Whisper model runs in your browser, so the recording is never uploaded. Download the text or subtitles (.srt). [Try it](https://paperwingpdf.com/audio-to-text/)
+- **Receipts to Excel** – photos, scans and PDFs of receipts become one spreadsheet of date, shop, VAT number, total, VAT and currency. Correct any cell, then download Excel or CSV. [Try it](https://paperwingpdf.com/receipts-to-excel/)
+- **ZATCA QR code reader** – read the QR code on a Saudi e-invoice (Fatoora) from a photo, screenshot or PDF: seller, VAT number, date, total and VAT, with checks and Excel export. [Try it](https://paperwingpdf.com/zatca-qr-code-reader/)
+- **Country photo sizes** – Resize image to KB now has ready sizes for US visa, UK passport and visa, India passport and e-Visa, and Canada passport photos, from each government's own website.
+
 ## New in November 2026
 
 - **PaperWingPDF Writing Check for Windows** – a free grammar checker and writing assistant for Word, Outlook, Chrome, Edge and other Windows programs. Mistakes are underlined as you type; select any text and click **✦ Improve** to polish, rephrase, change the tone or translate it. A private AI runs on your PC, so your emails and documents are never uploaded, and it works offline. [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9P8NJHS3ZBM7)
@@ -57,7 +64,7 @@ Prefer the browser? The same writing check is in the [Chrome](https://chromewebs
 
 Screenshots use sample documents. Everything shown runs in the browser; no file is uploaded.
 
-## 60 tools in one place
+## 63 tools in one place
 
 **Organize:** Merge PDF, Split PDF, Remove pages, Remove blank pages, Extract pages, Organize PDF, Rotate PDF, Resize pages, Pages per sheet, Make a booklet, Merge scanned sides
 
@@ -65,13 +72,13 @@ Screenshots use sample documents. Everything shown runs in the browser; no file 
 
 **Convert to PDF:** JPG to PDF, Scan to PDF, Word to PDF, PowerPoint to PDF, Excel to PDF, HTML to PDF
 
-**Convert from PDF:** PDF to JPG, PDF to PNG, Extract images, PDF to Word, PDF to Text, PDF to PowerPoint, PDF to Excel, PDF to PDF/A
+**Convert from PDF:** PDF to JPG, PDF to PNG, Extract images, PDF to Word, PDF to Text, PDF to PowerPoint, PDF to Excel, PDF to PDF/A, Receipts to Excel
 
 **Edit & sign:** Edit PDF, Sign PDF, Annotate PDF, Fill PDF forms, Flatten PDF, Page numbers, Header & footer, Bates numbering, Add bookmarks, Add watermark, Crop PDF
 
 **Security & privacy:** Hide personal info, Seal PDF, Verify sealed PDF, Check PDF safety, Remove hidden data, Protect PDF, Unlock PDF, Redact PDF, Edit PDF metadata
 
-**PDF intelligence:** AI writing assistant, Chat with PDF, PDF quiz maker, CV & resume checker, Compare PDF, AI Summarizer, Translate PDF, PDF to Markdown, Listen to PDF
+**PDF intelligence:** AI writing assistant, Chat with PDF, PDF quiz maker, CV & resume checker, Compare PDF, AI Summarizer, Translate PDF, PDF to Markdown, Listen to PDF, Audio to text, ZATCA QR code reader
 
 ## Highlights
 
