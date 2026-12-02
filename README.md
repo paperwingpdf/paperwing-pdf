@@ -14,7 +14,7 @@ Most online PDF tools upload your documents to their servers. Paperwing doesn't.
 
 ## New in December 2026
 
-- **Audio to text** – turn WhatsApp voice notes, meetings, interviews and lectures into text in about 100 languages, including Arabic and Urdu, or translate them into English. OpenAI's Whisper model runs in your browser, so the recording is never uploaded. Download the text or subtitles (.srt). [Try it](https://paperwingpdf.com/audio-to-text/)
+- **Audio to text** – record a meeting or lecture (the microphone, or an online meeting in a browser tab), or use a WhatsApp voice note, and turn it into text in about 100 languages, including Arabic and Urdu, or translate them into English. OpenAI's Whisper model runs in your browser, so the recording is never uploaded. Download the text or subtitles (.srt). [Try it](https://paperwingpdf.com/audio-to-text/)
 - **Receipts to Excel** – photos, scans and PDFs of receipts become one spreadsheet of date, shop, VAT number, total, VAT and currency. Correct any cell, then download Excel or CSV. [Try it](https://paperwingpdf.com/receipts-to-excel/)
 - **ZATCA QR code reader** – read the QR code on a Saudi e-invoice (Fatoora) from a photo, screenshot or PDF: seller, VAT number, date, total and VAT, with checks and Excel export. [Try it](https://paperwingpdf.com/zatca-qr-code-reader/)
 - **Passport and visa photo sizes** – Resize image to KB now has ready sizes for common passport and visa photos, from each government's own website.
