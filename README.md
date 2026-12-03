@@ -1,6 +1,6 @@
 # Paperwing PDF
 
-**60 free PDF tools that run entirely in your browser. Your files never leave your device.**
+**64 free PDF tools that run entirely in your browser. Your files never leave your device.**
 
 🌐 **[paperwingpdf.com](https://paperwingpdf.com)**
 
@@ -104,3 +104,7 @@ Use it in any modern browser on Windows, Mac, Linux, Android and iPhone, or inst
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](../../issues) or use the [contact page](https://paperwingpdf.com/contact/).
+
+---
+
+PaperWingPDF is an independent project and is not affiliated with any other software, app or repository using a similar name.
